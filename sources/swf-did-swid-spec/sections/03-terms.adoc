@@ -88,7 +88,7 @@ mechanism for differentiating instances of hashes
 NOTE: Software creating a hash prefixes (according to the specification) data to
 the hash indicating the algorithm used and the length of the hash, so that
 software receiving the hash knows how to verify it. Although multihash supports
-many hash algorithms, for interoperability, {{DID controllers}} *MUST* only use
+many hash algorithms, for interoperability, {{DID controller,DID controllers}} *MUST* only use
 the hash algorithms defined in the specification as permitted.
 
 [.source]
